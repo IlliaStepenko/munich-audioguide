@@ -1013,8 +1013,8 @@
       }
      ],
      "audio": {
-      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-1.mp3",
-      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-1.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-1-v2.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-1-v2.mp3"
      }
     },
     {
@@ -1043,8 +1043,8 @@
       }
      ],
      "audio": {
-      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-2.mp3",
-      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-2.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-2-v2.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-2-v2.mp3"
      }
     },
     {
@@ -1079,8 +1079,8 @@
       }
      ],
      "audio": {
-      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-3.mp3",
-      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-3.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-3-v2.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-3-v2.mp3"
      }
     },
     {
@@ -1115,8 +1115,8 @@
       }
      ],
      "audio": {
-      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-4.mp3",
-      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-4.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-4-v2.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-4-v2.mp3"
      }
     },
     {
@@ -1151,14 +1151,14 @@
       }
      ],
      "audio": {
-      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-5.mp3",
-      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-5.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-5-v2.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-5-v2.mp3"
      }
     }
    ],
    "introAudio": {
-    "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-intro.mp3",
-    "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-intro.mp3"
+    "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-intro-v2.mp3",
+    "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-intro-v2.mp3"
    }
   }
  ],
