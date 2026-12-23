@@ -961,6 +961,181 @@
      }
     }
    ]
+  },
+  {
+   "id": "english-garden-25",
+   "title": "Английский сад",
+   "city": "Мюнхен",
+   "date": "2026-12-25",
+   "summary": "Тестовый маршрут по парку",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg/960px-Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg",
+    "author": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg"
+   },
+   "parts": [
+    {
+     "title": "От Хофгартена к озеру",
+     "note": "Парк открыт и в праздник, рассказы читает голос телефона"
+    }
+   ],
+   "points": [
+    {
+     "name": "Хофгартен",
+     "years": "1613–1617",
+     "lat": 48.14294,
+     "lon": 11.58001,
+     "radius": 45,
+     "color": "teal",
+     "icon": "theatiner",
+     "story": "Сад у стен Резиденции разбили при Максимилиане Первом, больше четырёхсот лет назад. В центре стоит павильон Дианы, готовый с 1616 года. У него восемь арок, и от каждой уходит своя дорожка, поэтому отсюда удобно понять весь план сада.",
+     "more": "На крыше павильона стоит бронзовая фигура, символ Баварии. Это копия, а оригинал семнадцатого века хранится в Резиденции. Внутри посмотрите на четыре настенных фонтана, выложенных ракушками.",
+     "look": "Встаньте в центр павильона и посмотрите сквозь арки по очереди.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Dianatempel%2C_Hofgarten%2C_M%C3%BAnich%2C_Alemania%2C_2023-12-03%2C_DD_05.jpg/960px-Dianatempel%2C_Hofgarten%2C_M%C3%BAnich%2C_Alemania%2C_2023-12-03%2C_DD_05.jpg",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Dianatempel%2C_Hofgarten%2C_M%C3%BAnich%2C_Alemania%2C_2023-12-03%2C_DD_05.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Dianatempel%2C_Munich%2C_20251110_0810_5989.jpg/960px-Dianatempel%2C_Munich%2C_20251110_0810_5989.jpg",
+       "author": "Jakub Hałun",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Dianatempel%2C_Munich%2C_20251110_0810_5989.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/20221115_Dianatempel_M%C3%BCnchen_01.jpg/960px-20221115_Dianatempel_M%C3%BCnchen_01.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20221115_Dianatempel_M%C3%BCnchen_01.jpg"
+      }
+     ]
+    },
+    {
+     "name": "Волна на Айсбахе",
+     "years": "Серфинг в центре города",
+     "lat": 48.14349,
+     "lon": 11.58776,
+     "radius": 45,
+     "color": "red",
+     "icon": "most",
+     "story": "Под мостом у Дома искусства ручей Айсбах поднимается стоячей волной, и на ней катаются на досках даже зимой. Осенью 2025 года после чистки русла волна пропала, но весной 2026 года вернулась, и город снова разрешил серфинг.",
+     "more": "Айсбах берёт воду из Изара и бежит через Английский сад примерно два километра. Течение здесь очень сильное, поэтому кататься могут только опытные серферы. Лучше всего смотреть с моста.",
+     "look": "Серферы стоят в очереди на обоих берегах и прыгают на волну по одному.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Eisbachwelle_am_8.2.2019.jpg/960px-Eisbachwelle_am_8.2.2019.jpg",
+       "author": "Strubbl",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Eisbachwelle_am_8.2.2019.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Surfer_auf_und_an_der_Eisbachwelle_M%C3%BCnchen_Bild_1_2023-11-04.jpg/960px-Surfer_auf_und_an_der_Eisbachwelle_M%C3%BCnchen_Bild_1_2023-11-04.jpg",
+       "author": "Strubbl",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Surfer_auf_und_an_der_Eisbachwelle_M%C3%BCnchen_Bild_1_2023-11-04.jpg"
+      }
+     ]
+    },
+    {
+     "name": "Моноптер",
+     "years": "1832–1836",
+     "lat": 48.14988,
+     "lon": 11.59092,
+     "radius": 60,
+     "color": "teal",
+     "icon": "glyptothek",
+     "story": "Круглый греческий храм придумал Лео фон Кленце, автор Пропилей и Глиптотеки. Холм под ним искусственный: на ровном лугу сначала сложили кирпичное основание высотой пятнадцать метров, а потом несколько лет насыпали землю.",
+     "more": "Сам храм высотой около шестнадцати метров, его построили из известняка. После войны его пришлось восстанавливать, а последний большой ремонт закончился в 2016 году.",
+     "look": "Поднимитесь к колоннам: отсюда видны башни старого города.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg/960px-Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg",
+       "author": "Rufus46",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Monopteros_Englischer_Garten_Munich_2014_01.jpg/960px-Monopteros_Englischer_Garten_Munich_2014_01.jpg",
+       "author": "Julian Herzog",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Monopteros_Englischer_Garten_Munich_2014_01.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Schwabinger_Bach_Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg/960px-Schwabinger_Bach_Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg",
+       "author": "Rufus46",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Schwabinger_Bach_Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg"
+      }
+     ]
+    },
+    {
+     "name": "Китайская башня",
+     "years": "1789–1790",
+     "lat": 48.15255,
+     "lon": 11.5921,
+     "radius": 60,
+     "color": "red",
+     "icon": "petr",
+     "story": "Деревянная пагода высотой двадцать пять метров стоит здесь с первых лет парка. Образцом была пагода в лондонских садах Кью, она вдвое выше. В июле 1944 года башня сгорела после бомбёжки, а в 1952 году её открыли заново, точно такой же.",
+     "more": "Сам парк основали в 1789 году, и он одним из первых в Европе был открыт для всех. Внутрь башни посетителей обычно не пускают, наверх поднимаются только музыканты духового оркестра.",
+     "look": "На углах каждой крыши висят позолоченные колокольчики.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Chinesischer_Turm_M%C3%BCnchen.jpg/960px-Chinesischer_Turm_M%C3%BCnchen.jpg",
+       "author": "H. Helmlechner",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Chinesischer_Turm_M%C3%BCnchen.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/M%C3%BCnchen_-_Chinesischer_Turm_(2).jpg/960px-M%C3%BCnchen_-_Chinesischer_Turm_(2).jpg",
+       "author": "Fred Romero",
+       "license": "CC BY 2.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Chinesischer_Turm_(2).jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Chinesischer_Turm_M%C3%BCnchen_-_Turmspitze.jpg/960px-Chinesischer_Turm_M%C3%BCnchen_-_Turmspitze.jpg",
+       "author": "Maximilian Dörrbecker",
+       "license": "CC BY-SA 2.5",
+       "link": "https://commons.wikimedia.org/wiki/File:Chinesischer_Turm_M%C3%BCnchen_-_Turmspitze.jpg"
+      }
+     ]
+    },
+    {
+     "name": "Озеро Кляйнхесселоэр",
+     "years": "1803",
+     "lat": 48.16028,
+     "lon": 11.59794,
+     "radius": 80,
+     "color": "teal",
+     "icon": "rynok",
+     "story": "Озеро выкопали в начале девятнадцатого века, а потом расширили больше чем вдвое. Когда-то сторож парка наливал здесь пиво рабочим, и из этого выросло место для прогулок всего города. Сейчас на берегу стоит ресторан «Зеехаус».",
+     "more": "Озеро мелкое, площадью больше восьми гектаров, на нём три острова. На берегу стоят памятники Скеллю и Вернеку, которые создавали парк.",
+     "look": "Найдите три острова: зимой, без листвы, они видны лучше.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Kleinhessenloher_see_winter.JPG/960px-Kleinhessenloher_see_winter.JPG",
+       "author": "Wind",
+       "license": "CC BY-SA 2.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Kleinhessenloher_see_winter.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/M%C3%BCnchen_Englischer_Garten_Kleinhesseloher_See_429.jpg/960px-M%C3%BCnchen_Englischer_Garten_Kleinhesseloher_See_429.jpg",
+       "author": "GFreihalter",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Englischer_Garten_Kleinhesseloher_See_429.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/M%C3%BCnchen_Englischer_Garten_Kleinhesseloher_See_445.jpg/960px-M%C3%BCnchen_Englischer_Garten_Kleinhesseloher_See_445.jpg",
+       "author": "GFreihalter",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Englischer_Garten_Kleinhesseloher_See_445.jpg"
+      }
+     ]
+    }
+   ]
   }
  ],
  "icons": {
