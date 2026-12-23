@@ -1160,6 +1160,334 @@
     "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-intro-v2.mp3",
     "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-intro-v2.mp3"
    }
+  },
+  {
+   "id": "museums-26",
+   "title": "Музеи и Резиденция",
+   "city": "Мюнхен",
+   "date": "2026-12-26",
+   "summary": "С 10:00 до 17:00, все музеи в этот день открыты",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Antiquarium%2C_M%C3%BCnchner_Residenz.jpg/960px-Antiquarium%2C_M%C3%BCnchner_Residenz.jpg",
+    "author": "Wilfredo Rodríguez",
+    "license": "CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Antiquarium%2C_M%C3%BCnchner_Residenz.jpg"
+   },
+   "parts": [
+    {
+     "title": "Музеи у Кёнигсплац",
+     "note": "Утро: скульптуры, вазы и картины",
+     "path": [
+      [48.146292,11.565637],
+      [48.145,11.564722],
+      [48.1459,11.5656],
+      [48.147004,11.568317],
+      [48.148333,11.57]
+     ]
+    },
+    {
+     "title": "Резиденция",
+     "note": "После обеда: дворец, театр и короны. Внутри GPS слабый, включайте рассказы вручную",
+     "path": [
+      [48.148333,11.57],
+      [48.1451,11.5692],
+      [48.1432,11.5748],
+      [48.1427,11.5768],
+      [48.1421,11.5769],
+      [48.1418,11.5774],
+      [48.1408,11.5777],
+      [48.1402,11.5781],
+      [48.1402,11.5788],
+      [48.140833,11.580278]
+     ]
+    }
+   ],
+   "points": [
+    {
+     "name": "Глиптотека",
+     "years": "1816–1830, музей 10:00–17:00",
+     "time": "10:00",
+     "lat": 48.146292,
+     "lon": 11.565637,
+     "radius": 45,
+     "part": 1,
+     "color": "teal",
+     "icon": "glyptothek",
+     "story": "Это старейший публичный музей Мюнхена, и в нём только античная скульптура. Начните с зала Фавна. Огромный мраморный сатир заснул, захмелев, и скульптор высек его больше двух тысяч лет назад. Нашли его в Риме, у замка Святого Ангела. Кронпринц Людвиг купил статую, но Италия несколько лет не хотела её отпускать.",
+     "more": "Следующая остановка внутри: воины с храма Афайи на острове Эгина. Это две группы, и они сделаны с разницей всего в несколько лет. На одной раненый ещё улыбается, на другой уже по-настоящему умирает. Найдите и Пьяную старуху, которая обнимает кувшин с вином. На музей хватит часа, а во дворе есть кафе.",
+     "look": "Обойдите Фавна сзади и найдите у него маленький хвост.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Glyptothek_in_M%C3%BCnchen_in_2013.jpg/960px-Glyptothek_in_M%C3%BCnchen_in_2013.jpg",
+       "author": "High Contrast",
+       "license": "CC BY 3.0 de",
+       "link": "https://commons.wikimedia.org/wiki/File:Glyptothek_in_M%C3%BCnchen_in_2013.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Fauno_Barberini_-_Gliptoteca_de_M%C3%BAnich_(2).jpg/960px-Fauno_Barberini_-_Gliptoteca_de_M%C3%BAnich_(2).jpg",
+       "author": "Laci3",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Fauno_Barberini_-_Gliptoteca_de_M%C3%BAnich_(2).jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/20221202_Pediments_of_the_temple_of_Aphaia.jpg/960px-20221202_Pediments_of_the_temple_of_Aphaia.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20221202_Pediments_of_the_temple_of_Aphaia.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/20221202_Head_Aphrodite_Glyptothek.jpg/960px-20221202_Head_Aphrodite_Glyptothek.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20221202_Head_Aphrodite_Glyptothek.jpg"
+      }
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-1.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-1.mp3"
+     }
+    },
+    {
+     "name": "Античное собрание",
+     "years": "1848, музей 10:00–17:00",
+     "time": "11:00",
+     "lat": 48.145,
+     "lon": 11.564722,
+     "radius": 45,
+     "part": 1,
+     "color": "red",
+     "icon": "vaza",
+     "story": "Здание напротив Глиптотеки построил Георг Фридрих Цибланд по заказу того же короля Людвига. Внутри мелкие античные вещи: расписные вазы, бронза, стекло и золотые украшения. Главное сокровище помещается в ладонях. Это чаша мастера Эксекия, ей около двух с половиной тысяч лет.",
+     "more": "На дне чаши бог вина Дионис плывёт на корабле, вокруг мачты вьётся виноград, а рядом прыгают дельфины. Посмотрите и на золотой венок из Арменто с тончайшими листьями и цветами. Если времени мало, хватит получаса. Можно и пропустить этот музей и сразу идти к картинам.",
+     "look": "На чашах часто нарисованы глаза: когда гость пил, чаша становилась маской.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Staatliche_Antikensammlungen%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2024-04-02%2C_DD_01.jpg/960px-Staatliche_Antikensammlungen%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2024-04-02%2C_DD_01.jpg",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Staatliche_Antikensammlungen%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2024-04-02%2C_DD_01.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Photograph_taken_in_the_interior_of_the_Staatliche_Antikensammlungen_(State_Collections_of_Antiquities)%2C_K%C3%B6nigsplatz%2C_Munich%2C_Bavaria%2C_Germany%2C_23_July_2026_01.jpg/960px-Photograph_taken_in_the_interior_of_the_Staatliche_Antikensammlungen_(State_Collections_of_Antiquities)%2C_K%C3%B6nigsplatz%2C_Munich%2C_Bavaria%2C_Germany%2C_23_July_2026_01.jpg",
+       "author": "MaplesyrupSushi",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Photograph_taken_in_the_interior_of_the_Staatliche_Antikensammlungen_(State_Collections_of_Antiquities)%2C_K%C3%B6nigsplatz%2C_Munich%2C_Bavaria%2C_Germany%2C_23_July_2026_01.jpg"
+      }
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-2.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-2.mp3"
+     }
+    },
+    {
+     "name": "Египетский музей",
+     "years": "С 2013 года в новом здании, 10:00–18:00",
+     "time": "11:35",
+     "lat": 48.147004,
+     "lon": 11.568317,
+     "radius": 40,
+     "part": 1,
+     "color": "teal",
+     "icon": "obelisk",
+     "story": "Музея почти не видно: все его залы спрятаны под землёй. Наверху только широкая лестница и высокая бетонная стена, похожая на вход в древнюю гробницу. Построил его архитектор Петер Бём, и в 2013 году музей переехал сюда.",
+     "more": "Внутри хранятся статуи фараонов, золото нубийской царицы и стеклянный кубок Тутмоса Третьего, один из самых древних стеклянных сосудов с точной датой. Сегодня это запасной вариант. Если картины вам не так интересны, зайдите сюда вместо Пинакотеки.",
+     "look": "Вход здесь один: вниз по широкой лестнице.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Gabelsbergerstra%C3%9Fe_33%E2%80%9335_M%C3%BCnchen-3.jpg/960px-Gabelsbergerstra%C3%9Fe_33%E2%80%9335_M%C3%BCnchen-3.jpg",
+       "author": "Gras-Ober",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Gabelsbergerstra%C3%9Fe_33%E2%80%9335_M%C3%BCnchen-3.jpg"
+      }
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-3.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-3.mp3"
+     }
+    },
+    {
+     "name": "Старая Пинакотека",
+     "years": "1826–1836, музей 10:00–18:00",
+     "time": "11:45",
+     "lat": 48.148333,
+     "lon": 11.57,
+     "radius": 70,
+     "part": 1,
+     "color": "red",
+     "icon": "kartina",
+     "story": "Когда этот музей открылся в 1836 году, он был самым большим в мире. Здесь около семисот картин старых мастеров. Главный зал построили под одну картину: «Страшный суд» Рубенса высотой больше шести метров. А самый знаменитый портрет в музее написал Альбрехт Дюрер. В 1500 году он изобразил сам себя, в шубе и почти как Христа.",
+     "more": "Найдите ещё «Мадонну с гвоздикой»: это единственная картина Леонардо да Винчи в музеях Германии. У «Битвы Александра» Альтдорфера встаньте поближе и попробуйте сосчитать всадников. Новая Пинакотека закрыта на ремонт, поэтому часть её картин, в том числе Ван Гога, сейчас висит здесь. Выйдите отсюда около часа дня, чтобы спокойно успеть в Резиденцию.",
+     "look": "На фасаде видны заплаты из простого кирпича: так после войны закрыли пробоины от бомб.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Alte_Pinakothek_M%C3%BCnchen_01.jpg/960px-Alte_Pinakothek_M%C3%BCnchen_01.jpg",
+       "author": "Chronox-A",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Alte_Pinakothek_M%C3%BCnchen_01.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Albrecht_D%C3%BCrer_-_1500_self-portrait_(High_resolution_and_detail).jpg/960px-Albrecht_D%C3%BCrer_-_1500_self-portrait_(High_resolution_and_detail).jpg",
+       "author": "Альбрехт Дюрер",
+       "license": "общественное достояние",
+       "link": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_1500_self-portrait_(High_resolution_and_detail).jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Albrecht_Altdorfer_-_Schlacht_bei_Issus_(Alte_Pinakothek%2C_M%C3%BCnchen)_-_Google_Art_Project.jpg/960px-Albrecht_Altdorfer_-_Schlacht_bei_Issus_(Alte_Pinakothek%2C_M%C3%BCnchen)_-_Google_Art_Project.jpg",
+       "author": "Альбрехт Альтдорфер",
+       "license": "общественное достояние",
+       "link": "https://commons.wikimedia.org/wiki/File:Albrecht_Altdorfer_-_Schlacht_bei_Issus_(Alte_Pinakothek%2C_M%C3%BCnchen)_-_Google_Art_Project.jpg"
+      }
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-4.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-4.mp3"
+     }
+    },
+    {
+     "name": "Резиденция, музей",
+     "years": "1508–1918, 10:00–17:00, вход до 16:00",
+     "time": "13:30",
+     "lat": 48.1402,
+     "lon": 11.5781,
+     "radius": 45,
+     "part": 2,
+     "color": "red",
+     "icon": "rezidenciya",
+     "story": "Четыре века отсюда правили Баварией. Небольшая крепость разрослась в самый большой городской дворец Германии, и музей показывает больше ста пятидесяти залов. Вход с площади Макса Иосифа. Купите общий билет: в него входят музей, сокровищница и театр Кювилье.",
+     "more": "Не пытайтесь увидеть всё. Выберите главное: Антиквариум, галерею предков с сотней портретов в золотых рамах, роскошные Богатые покои и дворик с гротом, выложенным ракушками. Большую часть дворца после войны восстановили заново. Примерно с четверти четвёртого часть залов уже закрывают, поэтому не откладывайте осмотр.",
+     "look": "Антиквариум ждёт почти в самом начале осмотра, это зал номер семь.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Fa%C3%A7ade_of_the_inner_courtyard_of_the_munich_residence.jpg/960px-Fa%C3%A7ade_of_the_inner_courtyard_of_the_munich_residence.jpg",
+       "author": "AuHaidhausen",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_the_inner_courtyard_of_the_munich_residence.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Brunnenhof_M%C3%BCnchner_Residenz.jpg/960px-Brunnenhof_M%C3%BCnchner_Residenz.jpg",
+       "author": "Burkhard Mücke",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Brunnenhof_M%C3%BCnchner_Residenz.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Lion_mask_on_a_shield_of_the_Residenz_lions%2C_Munich.jpg/960px-Lion_mask_on_a_shield_of_the_Residenz_lions%2C_Munich.jpg",
+       "author": "Wilfredo Rodríguez",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Lion_mask_on_a_shield_of_the_Residenz_lions%2C_Munich.jpg"
+      }
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-5.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-5.mp3"
+     }
+    },
+    {
+     "name": "Антиквариум",
+     "years": "1568–1571",
+     "time": "",
+     "lat": 48.14065,
+     "lon": 11.578947,
+     "radius": 12,
+     "part": 2,
+     "color": "teal",
+     "icon": "feldherrnhalle",
+     "story": "Самый красивый зал Резиденции и один из самых старых. Герцог Альбрехт Пятый построил его для своей коллекции античных бюстов, отсюда и название. Потом его сын и внук превратили музей в зал для пиров. Длина зала шестьдесят шесть метров, и это крупнейший ренессансный зал к северу от Альп.",
+     "more": "Поднимите голову. В середине свода шестнадцать картин: Слава и добродетели, которые к ней ведут. А по бокам, у окон, нарисованы города, рынки и замки старой Баварии.",
+     "look": "Станьте у входа по центру: отсюда виден весь зал до камина.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Antiquarium%2C_M%C3%BCnchner_Residenz.jpg/960px-Antiquarium%2C_M%C3%BCnchner_Residenz.jpg",
+       "author": "Wilfredo Rodríguez",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Antiquarium%2C_M%C3%BCnchner_Residenz.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Antiquarium_(Hall_of_Antiquities)%2C_Munich_Residenz.jpg/960px-Antiquarium_(Hall_of_Antiquities)%2C_Munich_Residenz.jpg",
+       "author": "Jiuguang Wang",
+       "license": "CC BY-SA 2.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Antiquarium_(Hall_of_Antiquities)%2C_Munich_Residenz.jpg"
+      }
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-6.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-6.mp3"
+     }
+    },
+    {
+     "name": "Театр Кювилье",
+     "years": "1751–1755, вход до 16:00",
+     "time": "15:15",
+     "lat": 48.140833,
+     "lon": 11.580278,
+     "radius": 35,
+     "part": 2,
+     "color": "red",
+     "icon": "opera",
+     "story": "Придворный театр из красного бархата и золота. Архитектор Франсуа де Кювилье построил его в середине восемнадцатого века для курфюрста Макса Иосифа. В январе 1781 года здесь впервые прозвучала опера «Идоменей». Её написал и привёз в Мюнхен Моцарт, ему как раз исполнилось двадцать пять.",
+     "more": "В 1944 году здание театра погибло под бомбами. Но резные ложи успели разобрать и спрятать. В 1958 году, к восьмисотлетию города, их собрали снова, уже в другом крыле дворца. Вход из прохода между Фонтанным и Аптечным дворами. Сначала загляните сюда, а потом вернитесь в сокровищницу.",
+     "look": "Найдите самую пышную ложу в центре: она принадлежала курфюрсту.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz.jpg/960px-Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz.jpg",
+       "author": "AuHaidhausen",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz_Kurf%C3%BCrstenloge.jpg/960px-Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz_Kurf%C3%BCrstenloge.jpg",
+       "author": "AuHaidhausen",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz_Kurf%C3%BCrstenloge.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Cuvilli%C3%A9s_Theatre%2C_Munich%2C_view_from_second_tier_to_stage.jpg/960px-Cuvilli%C3%A9s_Theatre%2C_Munich%2C_view_from_second_tier_to_stage.jpg",
+       "author": "Gerda Arendt",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Cuvilli%C3%A9s_Theatre%2C_Munich%2C_view_from_second_tier_to_stage.jpg"
+      }
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-7.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-7.mp3"
+     }
+    },
+    {
+     "name": "Сокровищница",
+     "years": "Основана в 1565, вход до 16:00",
+     "time": "15:45",
+     "lat": 48.1402,
+     "lon": 11.5788,
+     "radius": 12,
+     "part": 2,
+     "color": "teal",
+     "icon": "korona",
+     "story": "В 1565 году герцог Альбрехт Пятый запретил потомкам продавать семейные драгоценности. Благодаря этому за пять веков накопилось больше тысячи двухсот вещей, и они занимают десять залов. Баварскую королевскую корону сделали, когда Бавария стала королевством, но на коронации её так никто и не надел.",
+     "more": "Поищите маленького всадника: святой Георгий сидит на коне, усыпанном алмазами, рубинами и изумрудами. Рядом лежат короны гораздо старше баварской. Одну приписывают императрице Кунигунде, другая приехала из Англии с невестой больше шестисот лет назад. Войдите сюда до четырёх, позже уже не пустят, а закрывается всё в пять.",
+     "look": "Найдите английскую корону: это самая старая из сохранившихся корон Англии.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Kronjuwelen2%2C_Schatzkammer_Residenz_M%C3%BCnchen.jpg/960px-Kronjuwelen2%2C_Schatzkammer_Residenz_M%C3%BCnchen.jpg",
+       "author": "Gryffindor",
+       "license": "общественное достояние",
+       "link": "https://commons.wikimedia.org/wiki/File:Kronjuwelen2%2C_Schatzkammer_Residenz_M%C3%BCnchen.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Schatzkammer_Residenz_M%C3%BCnchen_01.JPG/960px-Schatzkammer_Residenz_M%C3%BCnchen_01.JPG",
+       "author": "DALIBRI",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Schatzkammer_Residenz_M%C3%BCnchen_01.JPG"
+      }
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-8.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-8.mp3"
+     }
+    }
+   ],
+   "introAudio": {
+    "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/f-intro.mp3",
+    "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/museums-26/m-intro.mp3"
+   }
   }
  ],
  "icons": {
@@ -1183,6 +1511,9 @@
   "theatiner": "y M36 88V48h28v40z|y M34 48l16-12 16 12z|y M12 88V36h22v52zM66 88V36h22v52z|Y M28 36h6v52h-6zM82 36h6v52h-6z|n M10 36c0-13 7-17 13-24 6 7 13 11 13 24zM64 36c0-13 7-17 13-24 6 7 13 11 13 24zM44 88V74c0-8 12-8 12 0v14z|w M40 54h4v13h-4zM56 54h4v13h-4z|n M18 48h7v13h-7zM72 48h7v13h-7zM18 70h7v12h-7zM72 70h7v12h-7z",
   "feldherrnhalle": "c M6 82V30h88v52H84V56c0-13-16-13-16 0v26h-10V56c0-13-16-13-16 0v26H32V56c0-13-16-13-16 0v26z|b M4 25h92v6H4zM2 82h96v7H2z|n M46 82V64c0-5 8-5 8 0v18zM20 82V66c0-5 8-5 8 0v16zM72 82V66c0-5 8-5 8 0v16z",
   "rezidenciya": "Y M50 48m-38 0a38 38 0 1 0 76 0a38 38 0 1 0-76 0|y M24 26m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M76 26m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M50 50m-26 0a26 26 0 1 0 52 0a26 26 0 1 0-52 0|n M40 44m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M60 44m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M48 60h4v8h-4z|r M41 53h18l-9 10z",
-  "opera": "r M20 34l30-20 30 20z|c M24 34h52v12H24z|c M10 60l40-16 40 16v5H10z|c M16 65h7v18h-7zM30 65h7v18h-7zM46 65h8v18h-8zM63 65h7v18h-7zM77 65h7v18h-7z|b M8 83h84v6H8z|n M39 65h5v18h-5zM56 65h5v18h-5z"
+  "opera": "r M20 34l30-20 30 20z|c M24 34h52v12H24z|c M10 60l40-16 40 16v5H10z|c M16 65h7v18h-7zM30 65h7v18h-7zM46 65h8v18h-8zM63 65h7v18h-7zM77 65h7v18h-7z|b M8 83h84v6H8z|n M39 65h5v18h-5zM56 65h5v18h-5z",
+  "kartina": "y M12 18h76v64H12z|g M20 26h60v48H20z|n M20 74l18-26 14 16 10-10 18 20z|w M62 38m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0",
+  "korona": "y M14 76V34l18 18 18-30 18 30 18-18v42z|Y M14 76h72v10H14z|r M50 64m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0",
+  "vaza": "r M36 12h28v8l-6 8c18 10 20 36 0 52H42c-20-16-18-42 0-52l-6-8z|n M34 80h32v8H34zM27 48h46v7H27z"
  }
 }
