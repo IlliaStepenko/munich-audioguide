@@ -13,8 +13,8 @@
     "link": "https://commons.wikimedia.org/wiki/File:Marienplatz_Christkindlmarkt%2C_2013.jpg"
    },
    "introAudio": {
-    "f": "audio/f22.mp3",
-    "m": "audio/m22.mp3"
+    "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-intro.mp3",
+    "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-intro.mp3"
    },
    "parts": [
     {
@@ -100,8 +100,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f01.mp3",
-      "m": "audio/m01.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-1.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-1.mp3"
      }
     },
     {
@@ -144,8 +144,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f02.mp3",
-      "m": "audio/m02.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-2.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-2.mp3"
      }
     },
     {
@@ -182,8 +182,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f03.mp3",
-      "m": "audio/m03.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-3.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-3.mp3"
      }
     },
     {
@@ -226,8 +226,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f04.mp3",
-      "m": "audio/m04.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-4.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-4.mp3"
      }
     },
     {
@@ -270,8 +270,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f05.mp3",
-      "m": "audio/m05.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-5.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-5.mp3"
      }
     },
     {
@@ -308,8 +308,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f06.mp3",
-      "m": "audio/m06.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-6.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-6.mp3"
      }
     },
     {
@@ -323,7 +323,7 @@
      "color": "teal",
      "icon": "svyatoy-dukh",
      "story": "Когда-то это была церковь при средневековой больнице для бедных и путников. Внутри готический зал одет в пышное барокко, над которым работали братья Азам, самые известные декораторы Баварии. Их же руку можно узнать во многих церквях страны. После войны храм восстанавливали не одно десятилетие.",
-     "more": "С этой больницей связан старый обычай. Богатый горожанин завещал раз в год раздавать бедным брецели, и по улицам ездил всадник с полными мешками. Его звали «брецельный всадник». В одном из колоколов церкви этот обычай вспоминают до сих пор: колокол носит его имя. Больницу снесли в девятнадцатом веке, и на её месте вырос рынок.",
+     "more": "С этой больницей связан старый обычай. Богатый горожанин завещал раз в год раздавать бедным брецели, и по улицам ездил всадник с полными мешками. Его звали «брецельный всадник». Его и сейчас можно найти на большой фреске на своде. Больницу снесли в девятнадцатом веке, и на её месте вырос рынок.",
      "look": "Поднимите голову: фрески на своде рассказывают историю больницы.",
      "photos": [
       {
@@ -352,8 +352,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f07.mp3",
-      "m": "audio/m07.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-7.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-7.mp3"
      }
     },
     {
@@ -396,8 +396,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f08.mp3",
-      "m": "audio/m08.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-8.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-8.mp3"
      }
     },
     {
@@ -434,8 +434,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f09.mp3",
-      "m": "audio/m09.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-9.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-9.mp3"
      }
     },
     {
@@ -478,8 +478,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f10.mp3",
-      "m": "audio/m10.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-10.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-10.mp3"
      }
     },
     {
@@ -493,7 +493,7 @@
      "color": "teal",
      "icon": "burgersaal",
      "story": "Розовый фасад легко принять за жилой дом. Внутри две церкви, одна над другой. В нижней похоронен священник Руперт Майер. Он открыто проповедовал против нацистов, прошёл через тюрьму и концлагерь и умер в ноябре 1945 года во время службы. Горожане до сих пор заходят к нему по пути за покупками и касаются его бронзового бюста.",
-     "more": "Название означает «зал горожан». Здесь собиралось религиозное братство, для которого и построили здание, а церковью оно стало позже. В верхнем зале уцелели прекрасные деревянные ангелы. Вдоль стен нижней церкви стоят фигуры крестного пути почти в рост человека. В сочельник, на вечерней мессе в десять, здесь торжественно выносят маленькую фигурку младенца Христа, которую в городе очень любят.",
+     "more": "Название означает «зал горожан». Здесь собиралось религиозное братство, для которого и построили здание, а церковью оно стало позже. Здесь хранится «Ангел-хранитель» Игнаца Гюнтера, одна из лучших скульптур баварского рококо. Вдоль стен нижней церкви стоят фигуры крестного пути почти в рост человека. В сочельник, на вечерней мессе в десять, здесь торжественно выносят маленькую фигурку младенца Христа, которую в городе очень любят.",
      "look": "Бюст Майера блестит от прикосновений.",
      "photos": [
       {
@@ -522,8 +522,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f11.mp3",
-      "m": "audio/m11.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-11.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-11.mp3"
      }
     },
     {
@@ -566,8 +566,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f12.mp3",
-      "m": "audio/m12.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-12.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-12.mp3"
      }
     },
     {
@@ -610,8 +610,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f13.mp3",
-      "m": "audio/m13.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-13.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-13.mp3"
      }
     },
     {
@@ -654,8 +654,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f14.mp3",
-      "m": "audio/m14.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-14.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-14.mp3"
      }
     },
     {
@@ -698,8 +698,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f15.mp3",
-      "m": "audio/m15.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-15.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-15.mp3"
      }
     },
     {
@@ -742,8 +742,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f16.mp3",
-      "m": "audio/m16.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-16.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-16.mp3"
      }
     },
     {
@@ -780,8 +780,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f17.mp3",
-      "m": "audio/m17.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-17.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-17.mp3"
      }
     },
     {
@@ -824,8 +824,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f18.mp3",
-      "m": "audio/m18.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-18.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-18.mp3"
      }
     },
     {
@@ -868,8 +868,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f19.mp3",
-      "m": "audio/m19.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-19.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-19.mp3"
      }
     },
     {
@@ -912,8 +912,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f20.mp3",
-      "m": "audio/m20.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-20.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-20.mp3"
      }
     },
     {
@@ -956,8 +956,8 @@
       }
      ],
      "audio": {
-      "f": "audio/f21.mp3",
-      "m": "audio/m21.mp3"
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/f-21.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/munich-24/m-21.mp3"
      }
     }
    ]
