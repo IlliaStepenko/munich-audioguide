@@ -977,7 +977,7 @@
    "parts": [
     {
      "title": "От Хофгартена к озеру",
-     "note": "Парк открыт и в праздник, рассказы читает голос телефона"
+     "note": "Прогулка по зимнему парку, он открыт и в праздник"
     }
    ],
    "points": [
@@ -1011,7 +1011,11 @@
        "license": "CC BY 4.0",
        "link": "https://commons.wikimedia.org/wiki/File:20221115_Dianatempel_M%C3%BCnchen_01.jpg"
       }
-     ]
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-1.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-1.mp3"
+     }
     },
     {
      "name": "Волна на Айсбахе",
@@ -1037,7 +1041,11 @@
        "license": "CC BY-SA 4.0",
        "link": "https://commons.wikimedia.org/wiki/File:Surfer_auf_und_an_der_Eisbachwelle_M%C3%BCnchen_Bild_1_2023-11-04.jpg"
       }
-     ]
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-2.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-2.mp3"
+     }
     },
     {
      "name": "Моноптер",
@@ -1069,7 +1077,11 @@
        "license": "CC BY-SA 3.0",
        "link": "https://commons.wikimedia.org/wiki/File:Schwabinger_Bach_Monopteros_Winter_Englischer_Garten_Muenchen-1.jpg"
       }
-     ]
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-3.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-3.mp3"
+     }
     },
     {
      "name": "Китайская башня",
@@ -1101,7 +1113,11 @@
        "license": "CC BY-SA 2.5",
        "link": "https://commons.wikimedia.org/wiki/File:Chinesischer_Turm_M%C3%BCnchen_-_Turmspitze.jpg"
       }
-     ]
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-4.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-4.mp3"
+     }
     },
     {
      "name": "Озеро Кляйнхесселоэр",
@@ -1133,9 +1149,17 @@
        "license": "CC BY-SA 3.0",
        "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Englischer_Garten_Kleinhesseloher_See_445.jpg"
       }
-     ]
+     ],
+     "audio": {
+      "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-5.mp3",
+      "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-5.mp3"
+     }
     }
-   ]
+   ],
+   "introAudio": {
+    "f": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/f-intro.mp3",
+    "m": "https://raw.githubusercontent.com/IlliaStepenko/munich-audioguide/main/audio/english-garden-25/m-intro.mp3"
+   }
   }
  ],
  "icons": {
