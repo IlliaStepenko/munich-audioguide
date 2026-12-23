@@ -1,0 +1,989 @@
+{
+ "routes": [
+  {
+   "id": "munich-24",
+   "title": "Мюнхен пешком",
+   "city": "Мюнхен",
+   "date": "2026-12-24",
+   "summary": "Старый город с 10:00, вечерняя часть с 18:00",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Marienplatz_Christkindlmarkt%2C_2013.jpg/960px-Marienplatz_Christkindlmarkt%2C_2013.jpg",
+    "author": "Ashwin Chandrasekaran",
+    "license": "CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Marienplatz_Christkindlmarkt%2C_2013.jpg"
+   },
+   "introAudio": {
+    "f": "audio/f22.mp3",
+    "m": "audio/m22.mp3"
+   },
+   "parts": [
+    {
+     "title": "Старый город",
+     "note": "Днём, от автовокзала до Карловых ворот",
+     "path": [
+      [48.1376,11.5797],
+      [48.1372,11.5787],
+      [48.1368,11.5768],
+      [48.1373,11.5759],
+      [48.1371,11.5754],
+      [48.1365,11.5759],
+      [48.1361,11.5771],
+      [48.1352,11.5763],
+      [48.1365,11.5759],
+      [48.1373,11.575],
+      [48.1377,11.5736],
+      [48.1385,11.5738],
+      [48.1381,11.5722],
+      [48.1387,11.5705],
+      [48.1389,11.5683],
+      [48.1391,11.5663],
+      [48.1401,11.5652]
+     ]
+    },
+    {
+     "title": "Афины на Изаре",
+     "note": "Вечером, от Кёнигсплац к Мариенплац",
+     "path": [
+      [48.1467,11.5637],
+      [48.1461,11.5641],
+      [48.1459,11.5656],
+      [48.1451,11.5692],
+      [48.1432,11.5748],
+      [48.1427,11.5768],
+      [48.1421,11.5769],
+      [48.1418,11.5774],
+      [48.1408,11.5781],
+      [48.1396,11.5784],
+      [48.1377,11.577],
+      [48.1371,11.5754]
+     ]
+    }
+   ],
+   "points": [
+    {
+     "name": "Мост Хаккербрюкке",
+     "years": "1890–1894",
+     "time": "10:00",
+     "lat": 48.1417,
+     "lon": 11.5486,
+     "radius": 90,
+     "part": 1,
+     "color": "teal",
+     "icon": "most",
+     "story": "Первая достопримечательность ждёт прямо у автовокзала. Это один из немногих сохранившихся в Германии арочных мостов девятнадцатого века из кованого железа. Он перекинут через пути, ведущие к главному вокзалу. Летом молодёжь сидит прямо на его арках и провожает закат.",
+     "more": "Мост построила машиностроительная компания из Нюрнберга, предшественница нынешнего концерна MAN. В войну он был повреждён, а в начале пятидесятых его восстановили в прежнем виде. Имя досталось от соседней пивоварни «Хакер». Во время Октоберфеста через мост идут толпы людей в баварских костюмах: луг с пивными шатрами отсюда в нескольких минутах ходьбы.",
+     "look": "Посмотрите вдоль путей на восток: там видны башни Старого города.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Hackerbr%C3%BCcke_Munich_2014_03.jpg/960px-Hackerbr%C3%BCcke_Munich_2014_03.jpg",
+       "author": "Julian Herzog",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Hackerbr%C3%BCcke_Munich_2014_03.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Hackerbr%C3%BCcke_in_M%C3%BCnchen.jpg/960px-Hackerbr%C3%BCcke_in_M%C3%BCnchen.jpg",
+       "author": "Robert von Oliva",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Hackerbr%C3%BCcke_in_M%C3%BCnchen.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Hackerbr%C3%BCcke_M%C3%BCnchen_002.jpg/960px-Hackerbr%C3%BCcke_M%C3%BCnchen_002.jpg",
+       "author": "DALIBRI",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Hackerbr%C3%BCcke_M%C3%BCnchen_002.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Hackerbr%C3%BCcke_M%C3%BCnchen_004.jpg/960px-Hackerbr%C3%BCcke_M%C3%BCnchen_004.jpg",
+       "author": "DALIBRI",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Hackerbr%C3%BCcke_M%C3%BCnchen_004.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f01.mp3",
+      "m": "audio/m01.mp3"
+     }
+    },
+    {
+     "name": "Хофбройхаус",
+     "years": "Основан в 1589, здание 1897",
+     "time": "10:45",
+     "lat": 48.1376,
+     "lon": 11.5797,
+     "radius": 45,
+     "part": 1,
+     "color": "red",
+     "icon": "pivnaya",
+     "story": "Самая знаменитая пивная мира началась с экономии. Баварский герцог Вильгельм Пятый устал платить за привозное пиво и в 1589 году завёл собственную придворную пивоварню. Простых горожан сюда пустили только в девятнадцатом веке. У завсегдатаев здесь есть свои кружки, и хранятся они под замком, в специальном сейфе. Есть и мрачная страница: в феврале 1920 года в этом здании Гитлер огласил программу нацистской партии.",
+     "more": "Сначала пивоварня стояла у Старого двора, а в 1607 году появилась здесь, на площади Платцль. Нынешнее здание построили в 1897 году, когда само производство уже перенесли. Варят пиво теперь на окраине города, а здесь его только пьют. Знаменитую песню о Хофбройхаусе сочинил в 1935 году берлинец, а вовсе не мюнхенец. На первом этаже садятся на любые свободные места, за общие столы. Только не занимайте столы с табличкой Stammtisch: они закреплены за постоянными гостями.",
+     "look": "Найдите в зале сейф для кружек: в нём больше шестисот ячеек.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_04.jpg/960px-M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_04.jpg",
+       "author": "Bayreuth2009",
+       "license": "CC BY 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_04.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_02.jpg/960px-M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_02.jpg",
+       "author": "Bayreuth2009",
+       "license": "CC BY 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_02.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_05.jpg/960px-M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_05.jpg",
+       "author": "Bayreuth2009",
+       "license": "CC BY 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen%2C_Hofbr%C3%A4uhaus_am_Platzl_05.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Hofbr%C3%A4uhaus_M%C3%BCnchen_2023.jpg/960px-Hofbr%C3%A4uhaus_M%C3%BCnchen_2023.jpg",
+       "author": "Dr. Frank Gaeth",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Hofbr%C3%A4uhaus_M%C3%BCnchen_2023.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f02.mp3",
+      "m": "audio/m02.mp3"
+     }
+    },
+    {
+     "name": "Старая ратуша",
+     "years": "1470–1480, восстановлена после войны",
+     "time": "11:45",
+     "lat": 48.1368,
+     "lon": 11.5768,
+     "radius": 35,
+     "part": 1,
+     "color": "teal",
+     "icon": "staraya-ratusha",
+     "story": "Похожа на сказочный замок, но это настоящая средневековая ратуша. Её построил Йорг фон Хальсбах, тот же мастер, что возводил Фрауэнкирхе. Башня раньше была городскими воротами. В ноябре 1938 года в здешнем зале Геббельс произнёс речь, после которой по всей Германии начались еврейские погромы. В войну ратуша сильно пострадала, и башню восстановили только в семидесятых. Теперь в ней музей игрушек.",
+     "more": "Для бального зала ратуши скульптор Эразм Грассер около 1480 года вырезал из дерева фигурки танцоров-морисков. Они прыгают, изгибаются и строят рожи, и это одни из самых живых скульптур поздней готики. Десять из них сохранились и хранятся в городском музее. Сквозных арок внизу раньше не было: их пробили, когда уличное движение перестало помещаться в узкий проезд.",
+     "look": "Проход под зданием ведёт с Мариенплац в сторону улицы Таль.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/M%C3%BCnchen%2C_Altes_Rathaus_von_Marienplatz_(2016.JPG/960px-M%C3%BCnchen%2C_Altes_Rathaus_von_Marienplatz_(2016.JPG",
+       "author": "Pierre André",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen%2C_Altes_Rathaus_von_Marienplatz_(2016.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/GER_M%C3%BCnchen%2C_Altes_Rathaus_001.jpg/960px-GER_M%C3%BCnchen%2C_Altes_Rathaus_001.jpg",
+       "author": "-wuppertaler",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:GER_M%C3%BCnchen%2C_Altes_Rathaus_001.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Munich_-_Altes_Rathaus_-_7473.jpg/960px-Munich_-_Altes_Rathaus_-_7473.jpg",
+       "author": "Jorge Royan",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Munich_-_Altes_Rathaus_-_7473.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f03.mp3",
+      "m": "audio/m03.mp3"
+     }
+    },
+    {
+     "name": "Новая ратуша",
+     "years": "1867–1909",
+     "time": "11:55",
+     "lat": 48.1373,
+     "lon": 11.5759,
+     "radius": 40,
+     "part": 1,
+     "color": "red",
+     "icon": "novaya-ratusha",
+     "story": "Она кажется средневековой, но моложе многих вокзалов. Архитектор Георг фон Хауберриссер выиграл заказ совсем молодым, ему было около двадцати пяти. Башня поднимается на восемьдесят пять метров. В её эркере работают куранты: сорок три колокола и тридцать две фигуры почти в человеческий рост. Наверху играют свадьбу герцога Вильгельма и Ренаты Лотарингской 1568 года, и баварский рыцарь всегда побеждает лотарингского. Внизу танцуют бондари: по легенде, они первыми вышли на улицы после чумы, чтобы вернуть людям смелость.",
+     "more": "Строили ратушу в несколько этапов, почти сорок лет, поэтому части фасада немного отличаются цветом и рисунком. Фасад на площадь тянется почти на сто метров, и на нём можно найти баварских герцогов и королей, святых и сказочных чудовищ. На самом верху башни стоит «мюнхенское дитя», маленький монах с герба города. Во внутренние дворы обычно можно зайти свободно: там тихо даже в праздники.",
+     "look": "Куранты обычно играют в 11 и в 12 часов. В самом конце кричит золотой петушок.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Neues_Rathaus_M%C3%BCnchen_2018.jpg/960px-Neues_Rathaus_M%C3%BCnchen_2018.jpg",
+       "author": "Steffen Flor",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_2018.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Marienplatz_Christkindlmarkt%2C_2013.jpg/960px-Marienplatz_Christkindlmarkt%2C_2013.jpg",
+       "author": "Ashwin Chandrasekaran",
+       "license": "CC BY 2.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Marienplatz_Christkindlmarkt%2C_2013.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Neues_Rathaus_Marienplatz_M%C3%BCnchen_Germany_-_panoramio_(3).jpg/960px-Neues_Rathaus_Marienplatz_M%C3%BCnchen_Germany_-_panoramio_(3).jpg",
+       "author": "Hiroki Ogawa",
+       "license": "CC BY 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_Marienplatz_M%C3%BCnchen_Germany_-_panoramio_(3).jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Weihnachtsmarkt_vor_Neuem_Rathaus_M%C3%BCnchen_2024-12-02.jpg/960px-Weihnachtsmarkt_vor_Neuem_Rathaus_M%C3%BCnchen_2024-12-02.jpg",
+       "author": "Strubbl",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_vor_Neuem_Rathaus_M%C3%BCnchen_2024-12-02.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f04.mp3",
+      "m": "audio/m04.mp3"
+     }
+    },
+    {
+     "name": "Колонна Девы Марии",
+     "years": "1638",
+     "time": "",
+     "lat": 48.1371,
+     "lon": 11.5754,
+     "radius": 30,
+     "part": 1,
+     "color": "teal",
+     "icon": "kolonna",
+     "story": "От этой колонны площадь и получила имя Мариенплац. Её поставил курфюрст Максимилиан Первый в благодарность за то, что шведы в Тридцатилетнюю войну не разрушили город. Золотая Мария наверху старше самой колонны: её отлили в конце шестнадцатого века. У подножия четыре маленьких воина сражаются с чудовищами. Это война, голод, чума и ересь, главные страхи того времени.",
+     "more": "До середины девятнадцатого века здесь торговали зерном, и площадь называлась Рыночной, а потом Хлебной. Колонна долго служила точкой отсчёта: от неё мерили расстояния по баварским дорогам. Её полюбили, и похожие колонны появились по всей Центральной Европе, в том числе в Вене и Праге.",
+     "look": "Найдите льва, дракона, василиска и змею у ног воинов.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/20180801_Mariens%C3%A4ule_Munich.jpg/960px-20180801_Mariens%C3%A4ule_Munich.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20180801_Mariens%C3%A4ule_Munich.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Munich_-_Maria_column_05.jpg/960px-Munich_-_Maria_column_05.jpg",
+       "author": "Nino Barbieri",
+       "license": "CC BY-SA 2.5",
+       "link": "https://commons.wikimedia.org/wiki/File:Munich_-_Maria_column_05.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Putti_-_Marian_column.jpg/960px-Putti_-_Marian_column.jpg",
+       "author": "Croativ",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Putti_-_Marian_column.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Muenchen-Marienplatz-bjs-3.jpg/960px-Muenchen-Marienplatz-bjs-3.jpg",
+       "author": "Bjs",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Muenchen-Marienplatz-bjs-3.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f05.mp3",
+      "m": "audio/m05.mp3"
+     }
+    },
+    {
+     "name": "Церковь Святого Петра",
+     "years": "Приход старше самого города, XII век",
+     "time": "",
+     "lat": 48.1365,
+     "lon": 11.5759,
+     "radius": 35,
+     "part": 1,
+     "color": "teal",
+     "icon": "petr",
+     "story": "Мюнхенцы зовут её «Старый Петер». Это старейшая приходская церковь города. Наверх ведут около трёхсот ступеней, лифта нет, зато с высоты пятидесяти шести метров виден весь Старый город, а в ясную погоду и Альпы. На башне восемь циферблатов. Комик Карл Валентин объяснял это так: чтобы восемь человек могли одновременно узнать время.",
+     "more": "Холм под церковью называется Петерсбергль. По преданию, здесь жили монахи, и от них пошло имя города: Мюнхен значит «у монахов». Внутри, в стеклянном саркофаге, лежит скелет святой Мундиции, украшенный драгоценными камнями. Зрелище необычное, так что решите заранее, хотите ли вы его увидеть. А в наружной стене алтарной части ищите застрявшее пушечное ядро времён наполеоновских войн.",
+     "look": "Днём 24 декабря с башни обычно играет духовая музыка.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/20230304_St._Peter_church_Munich.jpg/960px-20230304_St._Peter_church_Munich.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20230304_St._Peter_church_Munich.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/St._Peter_(M%C3%BCnchen)_Hochaltar_%26_Deckengem%C3%A4lde.jpg/960px-St._Peter_(M%C3%BCnchen)_Hochaltar_%26_Deckengem%C3%A4lde.jpg",
+       "author": "H. Helmlechner",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:St._Peter_(M%C3%BCnchen)_Hochaltar_%26_Deckengem%C3%A4lde.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Neus_Rathaus_and_Munich_Frauenkirche_from_the_top_of_Peterskirche_(3511115137).jpg/960px-Neus_Rathaus_and_Munich_Frauenkirche_from_the_top_of_Peterskirche_(3511115137).jpg",
+       "author": "Paul Simpson",
+       "license": "CC BY 2.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Neus_Rathaus_and_Munich_Frauenkirche_from_the_top_of_Peterskirche_(3511115137).jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f06.mp3",
+      "m": "audio/m06.mp3"
+     }
+    },
+    {
+     "name": "Церковь Святого Духа",
+     "years": "XIV век, барокко 1720-х",
+     "time": "",
+     "lat": 48.1361,
+     "lon": 11.5771,
+     "radius": 30,
+     "part": 1,
+     "color": "teal",
+     "icon": "svyatoy-dukh",
+     "story": "Когда-то это была церковь при средневековой больнице для бедных и путников. Внутри готический зал одет в пышное барокко, над которым работали братья Азам, самые известные декораторы Баварии. Их же руку можно узнать во многих церквях страны. После войны храм восстанавливали не одно десятилетие.",
+     "more": "С этой больницей связан старый обычай. Богатый горожанин завещал раз в год раздавать бедным брецели, и по улицам ездил всадник с полными мешками. Его звали «брецельный всадник». В одном из колоколов церкви этот обычай вспоминают до сих пор: колокол носит его имя. Больницу снесли в девятнадцатом веке, и на её месте вырос рынок.",
+     "look": "Поднимите голову: фрески на своде рассказывают историю больницы.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/M%C3%BCnchen_Heilig-Geist-Kirche_2011.jpg/960px-M%C3%BCnchen_Heilig-Geist-Kirche_2011.jpg",
+       "author": "H. Helmlechner",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Heilig-Geist-Kirche_2011.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Interior_of_Heilig-Geist-Kirche_(Munich)_14.jpg/960px-Interior_of_Heilig-Geist-Kirche_(Munich)_14.jpg",
+       "author": "John Samuel",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Interior_of_Heilig-Geist-Kirche_(Munich)_14.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Interior_of_Heilig-Geist-Kirche_(Munich)_18.jpg/960px-Interior_of_Heilig-Geist-Kirche_(Munich)_18.jpg",
+       "author": "John Samuel",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Interior_of_Heilig-Geist-Kirche_(Munich)_18.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Iglesia_del_Espiritu_Santo%2C_M%C3%BAnich%2C_Alemania03.JPG/960px-Iglesia_del_Espiritu_Santo%2C_M%C3%BAnich%2C_Alemania03.JPG",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Iglesia_del_Espiritu_Santo%2C_M%C3%BAnich%2C_Alemania03.JPG"
+      }
+     ],
+     "audio": {
+      "f": "audio/f07.mp3",
+      "m": "audio/m07.mp3"
+     }
+    },
+    {
+     "name": "Виктуалиенмаркт",
+     "years": "С 1807 года",
+     "time": "до 14:00",
+     "lat": 48.1352,
+     "lon": 11.5763,
+     "radius": 45,
+     "part": 1,
+     "color": "teal",
+     "icon": "rynok",
+     "story": "Рынок переехал сюда в 1807 году, когда на Мариенплац стало тесно. Слово «виктуалии» означает съестные припасы. Здесь около сотни прилавков: сыр, колбасы, мёд, хлеб, специи. Бело-голубой столб посередине называется майским деревом. Фигурки на нём изображают городские ремёсла и праздники. По баварскому обычаю соседи пытаются такой столб украсть, а выкуп берут пивом и закуской.",
+     "more": "Вокруг стоят фонтаны с фигурами любимых городских комиков, среди них Карл Валентин и Лизль Карлштадт. К ним часто кладут живые цветы. В центре рынка есть пивной сад, где по очереди наливают пиво разных мюнхенских пивоварен. Свою еду с прилавков туда приносить можно, если сесть за столы без скатертей. Двадцать четвёртого декабря рынок закрывается рано, обычно к двум часам дня.",
+     "look": "Попробуйте горячий суп или булочку с лебер-кезе, мясным хлебом.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Viktualienmarkt_M%C3%BCnchen_mit_Maibaum_2022-11-12.jpg/960px-Viktualienmarkt_M%C3%BCnchen_mit_Maibaum_2022-11-12.jpg",
+       "author": "Strubbl",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Viktualienmarkt_M%C3%BCnchen_mit_Maibaum_2022-11-12.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Viktualienmarkt_bei_Nacht_mit_Adventssternen_und_Maibaum.jpg/960px-Viktualienmarkt_bei_Nacht_mit_Adventssternen_und_Maibaum.jpg",
+       "author": "Burkhard Mücke",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Viktualienmarkt_bei_Nacht_mit_Adventssternen_und_Maibaum.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/M%C3%BCnchner_Viktualienmarkt_-_Verkaufsstand_mit_Fr%C3%BCchten.jpg/960px-M%C3%BCnchner_Viktualienmarkt_-_Verkaufsstand_mit_Fr%C3%BCchten.jpg",
+       "author": "Jan Czeczotka",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchner_Viktualienmarkt_-_Verkaufsstand_mit_Fr%C3%BCchten.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Maibaum_2022_Viktualienmarkt_M%C3%BCnchen.jpg/960px-Maibaum_2022_Viktualienmarkt_M%C3%BCnchen.jpg",
+       "author": "Burkhard Mücke",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Maibaum_2022_Viktualienmarkt_M%C3%BCnchen.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f08.mp3",
+      "m": "audio/m08.mp3"
+     }
+    },
+    {
+     "name": "Фрауэнкирхе",
+     "years": "1468–1488",
+     "time": "12:50",
+     "lat": 48.1385,
+     "lon": 11.5738,
+     "radius": 55,
+     "part": 1,
+     "color": "teal",
+     "icon": "frauenkirche",
+     "story": "Главный собор и символ города. Огромную кирпичную церковь построили всего за двадцать лет, потрясающе быстро для средневековья. Башни поднимаются почти на девяносто девять метров, и в 2004 году горожане проголосовали, чтобы в Мюнхене не строили ничего выше ста. Купола-луковицы появились позже, около 1525 года. У входа в полу есть отпечаток, его зовут следом чёрта. По легенде, чёрт обрадовался, что в церкви нет окон, и топнул ногой. А окна просто закрывали колонны.",
+     "more": "Построил собор Йорг фон Хальсбах. Он умер в тот самый год, когда стройку закончили. Внутри стоит чёрная гробница императора Людвига Баварского с фигурами рыцарей в полный рост. В войну своды обрушились, и храм восстанавливали поэтапно несколько десятилетий. Внутри он светлый и строгий, без позолоты, поэтому многих удивляет. Вечером двадцать четвёртого собор закрывают и открывают снова в девять, а месса начинается в десять.",
+     "look": "Встаньте на след чёрта и проверьте, видны ли боковые окна.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Frauenkirche_Munich_March_2013.JPG/960px-Frauenkirche_Munich_March_2013.JPG",
+       "author": "Martin Falbisoner",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_March_2013.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Frauenkirche_M%C3%BCnchen_abends.jpg/960px-Frauenkirche_M%C3%BCnchen_abends.jpg",
+       "author": "Thomas Wolf, www.foto-tw.de",
+       "license": "CC BY-SA 3.0 de",
+       "link": "https://commons.wikimedia.org/wiki/File:Frauenkirche_M%C3%BCnchen_abends.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Frauenkirche_Munich_-_View.jpg/960px-Frauenkirche_Munich_-_View.jpg",
+       "author": "AuHaidhausen",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_-_View.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f09.mp3",
+      "m": "audio/m09.mp3"
+     }
+    },
+    {
+     "name": "Церковь Святого Михаила",
+     "years": "1583–1597",
+     "time": "13:05",
+     "lat": 48.1387,
+     "lon": 11.5705,
+     "radius": 35,
+     "part": 1,
+     "color": "teal",
+     "icon": "mihail",
+     "story": "Иезуиты построили её как ответ Реформации. Внутри вас ждёт огромный бочарный свод без единой опоры, один из крупнейших в мире; больше только у собора Святого Петра в Риме. Во время стройки рухнула башня, и герцог решил, что церковь была слишком мала, и велел её увеличить. В крипте похоронен Людвиг Второй, тот самый король, который построил замок Нойшванштайн.",
+     "more": "Заказал церковь герцог Вильгельм Пятый, тот самый, что основал Хофбройхаус. На фасаде рядами стоят его предки и правители, а сам герцог держит в руках модель церкви. Внутри есть и памятник Эжену Богарне, пасынку Наполеона, работы датчанина Торвальдсена. Богарне женился на баварской принцессе и умер в Мюнхене.",
+     "look": "На фасаде между дверями архангел Михаил побеждает дьявола.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/2271_-_M%C3%BCnchen_-_Michaelskirche_am_Neuhauser_Stra%C3%9Fe.JPG/960px-2271_-_M%C3%BCnchen_-_Michaelskirche_am_Neuhauser_Stra%C3%9Fe.JPG",
+       "author": "Andrew Bossi",
+       "license": "CC BY-SA 2.5",
+       "link": "https://commons.wikimedia.org/wiki/File:2271_-_M%C3%BCnchen_-_Michaelskirche_am_Neuhauser_Stra%C3%9Fe.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Kaufinger_stra%C3%9Fe_(9509538874).jpg/960px-Kaufinger_stra%C3%9Fe_(9509538874).jpg",
+       "author": "Stefan Jurca",
+       "license": "CC BY-SA 2.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Kaufinger_stra%C3%9Fe_(9509538874).jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/2274_-_M%C3%BCnchen_-_Michaelskirche.JPG/960px-2274_-_M%C3%BCnchen_-_Michaelskirche.JPG",
+       "author": "Andrew Bossi",
+       "license": "CC BY-SA 2.5",
+       "link": "https://commons.wikimedia.org/wiki/File:2274_-_M%C3%BCnchen_-_Michaelskirche.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ceiling_of_the_crossing_(detail)_-_Michaelskirche_-_Munich_-_Germany_2017.jpg/960px-Ceiling_of_the_crossing_(detail)_-_Michaelskirche_-_Munich_-_Germany_2017.jpg",
+       "author": "José Luiz",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Ceiling_of_the_crossing_(detail)_-_Michaelskirche_-_Munich_-_Germany_2017.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f10.mp3",
+      "m": "audio/m10.mp3"
+     }
+    },
+    {
+     "name": "Бюргерзальная церковь",
+     "years": "1709–1710",
+     "time": "",
+     "lat": 48.1389,
+     "lon": 11.5683,
+     "radius": 28,
+     "part": 1,
+     "color": "teal",
+     "icon": "burgersaal",
+     "story": "Розовый фасад легко принять за жилой дом. Внутри две церкви, одна над другой. В нижней похоронен священник Руперт Майер. Он открыто проповедовал против нацистов, прошёл через тюрьму и концлагерь и умер в ноябре 1945 года во время службы. Горожане до сих пор заходят к нему по пути за покупками и касаются его бронзового бюста.",
+     "more": "Название означает «зал горожан». Здесь собиралось религиозное братство, для которого и построили здание, а церковью оно стало позже. В верхнем зале уцелели прекрасные деревянные ангелы. Вдоль стен нижней церкви стоят фигуры крестного пути почти в рост человека. В сочельник, на вечерней мессе в десять, здесь торжественно выносят маленькую фигурку младенца Христа, которую в городе очень любят.",
+     "look": "Бюст Майера блестит от прикосновений.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/M%C3%BCnchen_B%C3%BCrgersaal_Front.JPG/960px-M%C3%BCnchen_B%C3%BCrgersaal_Front.JPG",
+       "author": "Zairon",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_B%C3%BCrgersaal_Front.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/M%C3%BCnchen_Neuhauser_Stra%C3%9Fe_14_B%C3%BCrgersaalkircheBW_2017-03-16_18-25-44.jpg/960px-M%C3%BCnchen_Neuhauser_Stra%C3%9Fe_14_B%C3%BCrgersaalkircheBW_2017-03-16_18-25-44.jpg",
+       "author": "Berthold Werner",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Neuhauser_Stra%C3%9Fe_14_B%C3%BCrgersaalkircheBW_2017-03-16_18-25-44.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Marianische_M%C3%A4nnerkongregation_Munich.jpg/960px-Marianische_M%C3%A4nnerkongregation_Munich.jpg",
+       "author": "Jebulon",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Marianische_M%C3%A4nnerkongregation_Munich.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/20180113_B%C3%BCrgersaalkirche_M%C3%BCnchen_07.jpg/960px-20180113_B%C3%BCrgersaalkirche_M%C3%BCnchen_07.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20180113_B%C3%BCrgersaalkirche_M%C3%BCnchen_07.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f11.mp3",
+      "m": "audio/m11.mp3"
+     }
+    },
+    {
+     "name": "Карловы ворота",
+     "years": "Впервые упомянуты в 1302",
+     "time": "13:15",
+     "lat": 48.1391,
+     "lon": 11.5663,
+     "radius": 40,
+     "part": 1,
+     "color": "teal",
+     "icon": "karlstor",
+     "story": "Западные ворота средневекового города. Раньше здесь стояла и высокая башня, но в 1857 году рядом взорвался порох, и её пришлось снести. Площадь за воротами официально называется Карлсплац, по имени курфюрста Карла Теодора. Горожане его не любили и зовут площадь Штахус, по старому трактиру. Зимой тут заливают каток.",
+     "more": "Имя Штахус, по самой известной версии, пошло от трактирщика Ойстахиуса Фёдерля, чей двор стоял неподалёку. В конце восемнадцатого века Карл Теодор велел снести городские укрепления, и город наконец смог расти. За воротами начинается главная пешеходная улица, она ведёт прямо к Мариенплац. А прямо под площадью спрятан целый подземный торговый этаж.",
+     "look": "Под аркой есть фигурки городских музыкантов и чудаков.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Karlstor_2021-06-27.jpg/960px-Karlstor_2021-06-27.jpg",
+       "author": "Strubbl",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Karlstor_2021-06-27.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Munich_-_Stachus_01_-_Karls_Tor.jpg/960px-Munich_-_Stachus_01_-_Karls_Tor.jpg",
+       "author": "Nino Barbieri",
+       "license": "CC BY-SA 2.5",
+       "link": "https://commons.wikimedia.org/wiki/File:Munich_-_Stachus_01_-_Karls_Tor.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Blick_durchs_Karlstor_in_Richtung_Neuhauser_Stra%C3%9Fe_2021-01-06.jpg/960px-Blick_durchs_Karlstor_in_Richtung_Neuhauser_Stra%C3%9Fe_2021-01-06.jpg",
+       "author": "Strubbl",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Blick_durchs_Karlstor_in_Richtung_Neuhauser_Stra%C3%9Fe_2021-01-06.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/20180113_Karlstor.jpg/960px-20180113_Karlstor.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20180113_Karlstor.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f12.mp3",
+      "m": "audio/m12.mp3"
+     }
+    },
+    {
+     "name": "Дворец юстиции",
+     "years": "1891–1897",
+     "time": "",
+     "lat": 48.1401,
+     "lon": 11.5652,
+     "radius": 50,
+     "part": 1,
+     "color": "red",
+     "icon": "sud",
+     "story": "Роскошный дворец со стеклянным куполом построил Фридрих фон Тирш. Но помнят его из-за 22 февраля 1943 года. В этот день здесь судили Ганса и Софи Шолль и Кристофа Пробста, студентов из группы «Белая роза». Они раздавали листовки против Гитлера. Процесс занял несколько часов, и в тот же день всех троих казнили. Софи был двадцать один год.",
+     "more": "Председательствовал на процессе Роланд Фрайслер, специально приехавший из Берлина. Он кричал на подсудимых, а приговор был решён заранее. Позже казнили и других участников группы, в том числе профессора Курта Хубера. В здании есть памятная комната, посвящённая этим процессам. В праздники дворец закрыт, поэтому просто остановитесь на минуту у фасада.",
+     "look": "Стеклянный купол лучше виден со стороны Старого ботанического сада.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Justizpalast_at_dusk_2.JPG/960px-Justizpalast_at_dusk_2.JPG",
+       "author": "Martin Falbisoner",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Justizpalast_at_dusk_2.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Palacio_de_Justicia%2C_Stachus%2C_M%C3%BAnich%2C_Alemania%2C_2015-07-04%2C_DD_11.JPG/960px-Palacio_de_Justicia%2C_Stachus%2C_M%C3%BAnich%2C_Alemania%2C_2015-07-04%2C_DD_11.JPG",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia%2C_Stachus%2C_M%C3%BAnich%2C_Alemania%2C_2015-07-04%2C_DD_11.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lichthof_Justizpalast_Muenchen.jpg/960px-Lichthof_Justizpalast_Muenchen.jpg",
+       "author": "Dipod",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Lichthof_Justizpalast_Muenchen.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Justizpalast_M%C3%BCnchen_2010.jpg/960px-Justizpalast_M%C3%BCnchen_2010.jpg",
+       "author": "Pixelteufel",
+       "license": "CC BY 2.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Justizpalast_M%C3%BCnchen_2010.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f13.mp3",
+      "m": "audio/m13.mp3"
+     }
+    },
+    {
+     "name": "Ленбаххаус",
+     "years": "1887–1891",
+     "time": "18:00",
+     "lat": 48.1467,
+     "lon": 11.5637,
+     "radius": 40,
+     "part": 2,
+     "color": "teal",
+     "icon": "lenbach",
+     "story": "Вилла в итальянском духе была домом художника Франца фон Ленбаха, самого модного портретиста своего времени. Сейчас это музей с крупнейшим в мире собранием «Синего всадника»: Кандинский, Франц Марк, Габриэле Мюнтер. Именно Мюнтер спрятала картины от нацистов в подвале своего дома, а потом подарила их городу. Золотистый корпус пристроило бюро Нормана Фостера.",
+     "more": "Кандинский жил в Мюнхене и в городке Мурнау неподалёку, и именно здесь он шаг за шагом пришёл к абстракции. Габриэле Мюнтер была его ученицей и спутницей. В 1957 году, к своему восьмидесятилетию, она подарила городу больше тысячи работ, и скромный городской музей разом стал знаменитым на весь мир. Сад перед виллой с фонтаном похож на итальянский.",
+     "look": "Вечером светится вывеска на новом корпусе.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Lenbachhaus_Historische_Villa.jpg/960px-Lenbachhaus_Historische_Villa.jpg",
+       "author": "Lenbachhaus",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Lenbachhaus_Historische_Villa.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Museum_Lenbachhaus_in_M%C3%BCnchen%2C_2013.jpg/960px-Museum_Lenbachhaus_in_M%C3%BCnchen%2C_2013.jpg",
+       "author": "High Contrast",
+       "license": "CC BY 3.0 de",
+       "link": "https://commons.wikimedia.org/wiki/File:Museum_Lenbachhaus_in_M%C3%BCnchen%2C_2013.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Lenbachhaus_in_M%C3%BCnchen_14.jpg/960px-Lenbachhaus_in_M%C3%BCnchen_14.jpg",
+       "author": "Burkhard Mücke",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Lenbachhaus_in_M%C3%BCnchen_14.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Marc_-_Das_%C3%84ffchen_1290138.jpg/960px-Marc_-_Das_%C3%84ffchen_1290138.jpg",
+       "author": "Франц Марк, «Обезьянка»",
+       "license": "общественное достояние",
+       "link": "https://commons.wikimedia.org/wiki/File:Marc_-_Das_%C3%84ffchen_1290138.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f14.mp3",
+      "m": "audio/m14.mp3"
+     }
+    },
+    {
+     "name": "Пропилеи",
+     "years": "Открыты в 1862",
+     "time": "",
+     "lat": 48.1461,
+     "lon": 11.5641,
+     "radius": 40,
+     "part": 2,
+     "color": "red",
+     "icon": "propilei",
+     "story": "Перед вами греческие ворота посреди Баварии. Король Людвиг Первый мечтал сделать из Мюнхена Афины на Изаре. Архитектор Лео фон Кленце взял за образец вход на афинский Акрополь. Ворота посвящены дружбе с Грецией: сын Людвига, Отто, стал её первым королём. Пока шла стройка, Людвиг отрёкся от престола и достроил ворота за свой счёт. А в год их открытия Отто свергли.",
+     "more": "По обе стороны ворот стоят башни, а рельефы рассказывают об освободительной войне греков против Османской империи. На стенах написаны имена её героев. Раньше через ворота ездили машины, теперь их обычно объезжают. Вечером, когда включают подсветку, колонны выглядят особенно хорошо.",
+     "look": "Колонны здесь дорические, самые строгие. На соседних музеях другие.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Propyl%C3%A4en%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2024-04-02%2C_DD_03.jpg/960px-Propyl%C3%A4en%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2024-04-02%2C_DD_03.jpg",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Propyl%C3%A4en%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2024-04-02%2C_DD_03.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Propyl%C3%A4en%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2023-12-03%2C_DD_02.jpg/960px-Propyl%C3%A4en%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2023-12-03%2C_DD_02.jpg",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Propyl%C3%A4en%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania%2C_2023-12-03%2C_DD_02.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/M%C3%BCnchen_BW_2017-03-15_19-38-45.jpg/960px-M%C3%BCnchen_BW_2017-03-15_19-38-45.jpg",
+       "author": "Berthold Werner",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_BW_2017-03-15_19-38-45.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/M%C3%BCnchen_BW_2017-03-15_18-56-18.jpg/960px-M%C3%BCnchen_BW_2017-03-15_18-56-18.jpg",
+       "author": "Berthold Werner",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_BW_2017-03-15_18-56-18.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f15.mp3",
+      "m": "audio/m15.mp3"
+     }
+    },
+    {
+     "name": "Глиптотека и Кёнигсплац",
+     "years": "1816–1830",
+     "time": "",
+     "lat": 48.1459,
+     "lon": 11.5656,
+     "radius": 55,
+     "part": 2,
+     "color": "red",
+     "icon": "glyptothek",
+     "story": "Глиптотека слева, если идти к центру, это старейший публичный музей Мюнхена. Внутри только древние скульптуры, и среди них спящий Фавн Барберини. Напротив стоит музей античного искусства. У площади есть и тёмное прошлое: в мае 1933 года здесь сжигали книги, а потом нацисты замостили её гранитом для парадов. Траву вернули только в конце восьмидесятых.",
+     "more": "Главное сокровище музея привезли с острова Эгина: это фигуры воинов с фронтонов храма Афайи. Людвиг купил их, ещё будучи наследником. До войны залы были расписаны фресками, но они погибли при бомбёжках. Восстанавливать их не стали, и сейчас скульптуры стоят среди простых кирпичных стен. Многие считают, что так даже лучше.",
+     "look": "Сравните капители: у Глиптотеки завитки, напротив листья аканта.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Glyptothek_in_M%C3%BCnchen_in_2013.jpg/960px-Glyptothek_in_M%C3%BCnchen_in_2013.jpg",
+       "author": "High Contrast",
+       "license": "CC BY 3.0 de",
+       "link": "https://commons.wikimedia.org/wiki/File:Glyptothek_in_M%C3%BCnchen_in_2013.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Glyptothek%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania06.JPG/960px-Glyptothek%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania06.JPG",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Glyptothek%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania06.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/20221202_Pediments_of_the_temple_of_Aphaia.jpg/960px-20221202_Pediments_of_the_temple_of_Aphaia.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20221202_Pediments_of_the_temple_of_Aphaia.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Glyptothek%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania18.JPG/960px-Glyptothek%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania18.JPG",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Glyptothek%2C_K%C3%B6nigsplatz%2C_M%C3%BAnich%2C_Alemania18.JPG"
+      }
+     ],
+     "audio": {
+      "f": "audio/f16.mp3",
+      "m": "audio/m16.mp3"
+     }
+    },
+    {
+     "name": "Обелиск на Каролиненплац",
+     "years": "1833",
+     "time": "",
+     "lat": 48.1451,
+     "lon": 11.5692,
+     "radius": 50,
+     "part": 2,
+     "color": "red",
+     "icon": "obelisk",
+     "story": "Чёрный обелиск высотой двадцать девять метров покрыт бронзой. Это памятник тридцати тысячам баварских солдат, погибших в 1812 году в русском походе Наполеона. Бавария тогда была его союзницей, и домой вернулись немногие. Надпись гласит, что они тоже умерли за освобождение отечества. Историки спорят об этой фразе до сих пор.",
+     "more": "По распространённой версии, на бронзу для обелиска пошли переплавленные пушки. От площади лучами расходятся улицы, и вся она задумана как часть парадной дороги из королевского дворца на запад. Дорога называется Бриеннерштрассе, в честь битвы при Бриенне 1814 года. Тогда Бавария уже воевала против Наполеона.",
+     "look": "Площадь круглая, по образцу парижской площади Звезды.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Karolinenplatz_in_Munich_with_the_Obelisk.jpg/960px-Karolinenplatz_in_Munich_with_the_Obelisk.jpg",
+       "author": "High Contrast",
+       "license": "CC BY 3.0 de",
+       "link": "https://commons.wikimedia.org/wiki/File:Karolinenplatz_in_Munich_with_the_Obelisk.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Karolinenplatz_M%C3%BCnchen.JPG/960px-Karolinenplatz_M%C3%BCnchen.JPG",
+       "author": "Schlaier",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Karolinenplatz_M%C3%BCnchen.JPG"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/M%C3%BCnchen_-_Obelisk_am_Karolinenplatz_(1).jpg/960px-M%C3%BCnchen_-_Obelisk_am_Karolinenplatz_(1).jpg",
+       "author": "Fred Romero",
+       "license": "CC BY 2.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Obelisk_am_Karolinenplatz_(1).jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f17.mp3",
+      "m": "audio/m17.mp3"
+     }
+    },
+    {
+     "name": "Театинеркирхе",
+     "years": "1663–1690, фасад 1768",
+     "time": "",
+     "lat": 48.1421,
+     "lon": 11.5769,
+     "radius": 35,
+     "part": 2,
+     "color": "red",
+     "icon": "theatiner",
+     "story": "Жёлтая церковь, которая принесла в Мюнхен кусочек Италии. Курфюрст Фердинанд Мария и его жена Генриетта Аделаида Савойская десять лет ждали наследника и дали обет построить храм. Сын родился, и строить позвали итальянцев. Снаружи церковь яркая, а внутри совершенно белая. Многие уверены, что это красивейший интерьер города.",
+     "more": "Первым архитектором был Агостино Барелли из Болоньи, за образец он взял церковь в Риме. Башен в его проекте не было, их придумал Энрико Цуккалли. Фасад закончили только через сто лет, уже в стиле рококо, отец и сын Кювилье. В крипте похоронены баварские курфюрсты и короли. Двадцать четвёртого декабря месса здесь начинается в восемь вечера.",
+     "look": "Приглядитесь к верху башен: они украшены каменными завитками, похожими на улиток.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Theatinerkirche_Munich%2C_March_2018.jpg/960px-Theatinerkirche_Munich%2C_March_2018.jpg",
+       "author": "Martin Falbisoner",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Theatinerkirche_Munich%2C_March_2018.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Theatinerkirche_M%C3%BCnchen_2014.jpg/960px-Theatinerkirche_M%C3%BCnchen_2014.jpg",
+       "author": "High Contrast",
+       "license": "CC BY 3.0 de",
+       "link": "https://commons.wikimedia.org/wiki/File:Theatinerkirche_M%C3%BCnchen_2014.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/20221115_Theatinerkirche_Munich_01.jpg/960px-20221115_Theatinerkirche_Munich_01.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20221115_Theatinerkirche_Munich_01.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Oculus_cupola_Theatinerkirche_Munich.jpg/960px-Oculus_cupola_Theatinerkirche_Munich.jpg",
+       "author": "Jebulon",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Oculus_cupola_Theatinerkirche_Munich.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f18.mp3",
+      "m": "audio/m18.mp3"
+     }
+    },
+    {
+     "name": "Фельдхернхалле",
+     "years": "1841–1844",
+     "time": "",
+     "lat": 48.1418,
+     "lon": 11.5774,
+     "radius": 32,
+     "part": 2,
+     "color": "red",
+     "icon": "feldherrnhalle",
+     "story": "Зал полководцев повторяет знаменитую Лоджию Ланци во Флоренции. Здесь 9 ноября 1923 года полиция остановила пивной путч Гитлера. Придя к власти, нацисты устроили тут мемориал и требовали от прохожих вскидывать руку. Кто не хотел, сворачивал в переулок за зданием. В память об этих людях там выложена дорожка из бронзовых камней. Фасад может быть в лесах, идёт реставрация.",
+     "more": "Внутри стоят два полководца, граф Тилли и князь Вреде. Говорят, что писатель Лион Фейхтвангер шутил: один никогда не был баварцем, а другой никогда не был полководцем. Два каменных льва на ступенях тоже с историей. У того, что смотрит на дворец, пасть открыта, а у того, что ближе к церкви, закрыта. Горожане объясняют: о власти можно рычать, а о церкви лучше молчать.",
+     "look": "Зайдите в переулок Вискардигассе и найдите золотистую дорожку.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Feldherrnhalle_M%C3%BCnchen.jpg/960px-Feldherrnhalle_M%C3%BCnchen.jpg",
+       "author": "Thomas Wolf, www.foto-tw.de",
+       "license": "CC BY-SA 3.0 de",
+       "link": "https://commons.wikimedia.org/wiki/File:Feldherrnhalle_M%C3%BCnchen.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/20230122_Feldherrnhalle.jpg/960px-20230122_Feldherrnhalle.jpg",
+       "author": "Flocci Nivis",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:20230122_Feldherrnhalle.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Munich_-_Odeonsplatz_Feldherrnhalle_-_5127.jpg/960px-Munich_-_Odeonsplatz_Feldherrnhalle_-_5127.jpg",
+       "author": "Jorge Royan",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Munich_-_Odeonsplatz_Feldherrnhalle_-_5127.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Feldherrnhalle(Field_Marshal's_Hall)_at_Odeonsplatz%2C_Munich_(Ank_Kumar)_04.jpg/960px-Feldherrnhalle(Field_Marshal's_Hall)_at_Odeonsplatz%2C_Munich_(Ank_Kumar)_04.jpg",
+       "author": "Ank Kumar",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Feldherrnhalle(Field_Marshal's_Hall)_at_Odeonsplatz%2C_Munich_(Ank_Kumar)_04.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f19.mp3",
+      "m": "audio/m19.mp3"
+     }
+    },
+    {
+     "name": "Резиденция",
+     "years": "С 1385 года",
+     "time": "",
+     "lat": 48.1408,
+     "lon": 11.5781,
+     "radius": 38,
+     "part": 2,
+     "color": "teal",
+     "icon": "rezidenciya",
+     "story": "Больше пятисот лет отсюда правили Баварией. Всё началось с небольшого замка, а закончилось дворцом с десятью дворами. Последний король ушёл отсюда в ноябре 1918 года. Во время войны дворец почти полностью сгорел, и восстанавливали его десятилетиями. У ворот стоят бронзовые львы со щитами. Потрите маленькую львиную морду на щите, это к удаче.",
+     "more": "Главный зал дворца, Антиквариум, протянулся на шестьдесят шесть метров, и это крупнейший ренессансный зал к северу от Альп. Со львами связана легенда. Студент повесил на ворота листок с насмешками над любовницей короля Людвига Первого, танцовщицей Лолой Монтес. Его поймали, но король его простил. Выходя, студент на радостях потрогал льва, и с тех пор это приносит удачу.",
+     "look": "Львиные носы на щитах сияют: их трогает каждый прохожий.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Lion_mask_on_a_shield_of_the_Residenz_lions%2C_Munich.jpg/960px-Lion_mask_on_a_shield_of_the_Residenz_lions%2C_Munich.jpg",
+       "author": "Wilfredo Rodríguez",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Lion_mask_on_a_shield_of_the_Residenz_lions%2C_Munich.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Antiquarium%2C_M%C3%BCnchner_Residenz.jpg/960px-Antiquarium%2C_M%C3%BCnchner_Residenz.jpg",
+       "author": "Wilfredo Rodríguez",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Antiquarium%2C_M%C3%BCnchner_Residenz.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Au%C3%9Fenbereich_der_Pf%C3%A4lzer_Residenz-Weinstube_im_Kaiserhof_der_M%C3%BCnchner_Residenz.jpg/960px-Au%C3%9Fenbereich_der_Pf%C3%A4lzer_Residenz-Weinstube_im_Kaiserhof_der_M%C3%BCnchner_Residenz.jpg",
+       "author": "Jan Czeczotka",
+       "license": "CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Au%C3%9Fenbereich_der_Pf%C3%A4lzer_Residenz-Weinstube_im_Kaiserhof_der_M%C3%BCnchner_Residenz.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Fa%C3%A7ade_of_the_inner_courtyard_of_the_munich_residence.jpg/960px-Fa%C3%A7ade_of_the_inner_courtyard_of_the_munich_residence.jpg",
+       "author": "AuHaidhausen",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_the_inner_courtyard_of_the_munich_residence.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f20.mp3",
+      "m": "audio/m20.mp3"
+     }
+    },
+    {
+     "name": "Национальный театр",
+     "years": "1818, восстановлен в 1963",
+     "time": "",
+     "lat": 48.1396,
+     "lon": 11.5784,
+     "radius": 45,
+     "part": 2,
+     "color": "teal",
+     "icon": "opera",
+     "story": "Здесь работает Баварская опера, и здесь впервые прозвучали «Тристан и Изольда» Вагнера. Театр сгорел в 1823 году, через несколько лет после открытия. Говорят, стоял мороз, вода замёрзла, и тушить пытались пивом из соседней пивоварни. Горожане собрали деньги, и театр быстро отстроили. В 1943 году его разбомбили, и он снова открылся через двадцать лет. На площади сидит король Максимилиан Первый Иосиф.",
+     "more": "Премьера «Тристана и Изольды» прошла здесь в 1865 году. Оплатил её молодой король Людвиг Второй, страстный поклонник Вагнера. Через три года тут же впервые спели «Нюрнбергских мейстерзингеров». Когда театр лежал в руинах после войны, горожане собирали деньги на его восстановление, как и их предки. На ступенях под колоннами любят сидеть летними вечерами, а сейчас отсюда хорошо видна освещённая площадь.",
+     "look": "По рассказам, королю не нравилось, что памятник изображает его сидящим.",
+     "photos": [
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/M%C3%BCnchen_BW_2017-03-16_19-55-33.jpg/960px-M%C3%BCnchen_BW_2017-03-16_19-55-33.jpg",
+       "author": "Berthold Werner",
+       "license": "CC BY-SA 3.0",
+       "link": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_BW_2017-03-16_19-55-33.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Bavarian_State_Opera%2C_Munich.jpg/960px-Bavarian_State_Opera%2C_Munich.jpg",
+       "author": "Wilfredo Rodríguez",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Bavarian_State_Opera%2C_Munich.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/GER_M%C3%BCnchen%2C_Max-Joseph-Platz_0001.jpg/960px-GER_M%C3%BCnchen%2C_Max-Joseph-Platz_0001.jpg",
+       "author": "-wuppertaler",
+       "license": "CC BY 4.0",
+       "link": "https://commons.wikimedia.org/wiki/File:GER_M%C3%BCnchen%2C_Max-Joseph-Platz_0001.jpg"
+      },
+      {
+       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Max-Joseph-Platz_-_DSC07513.jpg/960px-Max-Joseph-Platz_-_DSC07513.jpg",
+       "author": "Daderot",
+       "license": "CC0",
+       "link": "https://commons.wikimedia.org/wiki/File:Max-Joseph-Platz_-_DSC07513.jpg"
+      }
+     ],
+     "audio": {
+      "f": "audio/f21.mp3",
+      "m": "audio/m21.mp3"
+     }
+    }
+   ]
+  }
+ ],
+ "icons": {
+  "most": "n M4 70h92v8H4z|r M8 70C20 24 80 24 92 70h-8C73 35 27 35 16 70z|r M30 44h4v28h-4zM48 38h4v34h-4zM66 44h4v28h-4z|b M8 78h14v12H8zM78 78h14v12H78z",
+  "pivnaya": "n M66 44h12c10 0 10 32 0 32H66v-8h8c4 0 4-16 0-16h-8z|y M22 36h46v52H22z|Y M33 48h5v30h-5zM50 48h5v30h-5z|g M18 42c-7-16 8-24 15-19 6-11 21-9 25 0 13-4 20 11 12 19z",
+  "staraya-ratusha": "c M10 88V52h48v36z|n M6 52l11-15h36l9 15z|c M60 88V30h26v58z|n M57 30L73 3l16 27z|r M73 40m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M18 58h7v11h-7zM31 58h7v11h-7zM44 58h7v11h-7z|n M66 88V70c0-9 14-9 14 0v18z",
+  "novaya-ratusha": "c M6 88V52h88v36z|b M6 52h88v4H6z|c M39 88V34h22v54z|n M37 34L50 3l13 31zM8 52l8-12 8 12zM76 52l8-12 8 12zM50 42m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M13 62h6v9h-6zM26 62h6v9h-6zM68 62h6v9h-6zM81 62h6v9h-6z|r M42 53h16v13H42z|y M45 57h4v8h-4zM51 57h4v8h-4z|n M44 88V76c0-8 12-8 12 0v12z",
+  "kolonna": "b M45 76V46h10v30z|c M40 42h20v5H40zM34 76h32v12H34z|n M28 88h44v5H28z|y M42 42c0-16 4-21 8-22 4 1 8 6 8 22zM50 14m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0|Y M43 8l3 3 4-6 4 6 3-3v5H43z|r M36 80h6v5h-6zM58 80h6v5h-6z",
+  "petr": "r M32 88V46h36v42z|R M58 46h10v42H58z|n M28 42h44v5H28z|c M38 42V28h24v14z|n M36 28L50 3l14 25z|w M42 57m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M58 57m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0|n M41 53h2v5h-2zM57 53h2v5h-2zM44 88V74c0-8 12-8 12 0v14z",
+  "svyatoy-dukh": "g M42 22c0-14 16-14 16 0z|Y M44 22h12v8H44z|y M18 88V48c12-2 14-18 32-20 18 2 20 18 32 20v40z|Y M16 58h68v4H16z|r M28 68h8v13h-8zM64 68h8v13h-8z|n M42 88V72c0-10 16-10 16 0v16zM50 46m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0",
+  "rynok": "n M16 42h5v24h-5zM79 42h5v24h-5zM12 66h76v22H12z|r M6 42l10-22h68l10 22z|c M28 20h11l-3 22H22zM61 20h11l6 22H64z|y M26 60m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0M42 60m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0|g M58 60m-7 0a7 7 0 1 0 14 0a7 7 0 1 0-14 0|r M73 60m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0|y M20 72h60v4H20z",
+  "frauenkirche": "R M64 88V58l8-8h18l6 8v30z|r M12 88V40h24v48zM42 88V40h24v48z|R M29 40h7v48h-7zM59 40h7v48h-7z|g M10 40c-3-18 7-23 14-28 7 5 17 10 14 28zM40 40c-3-18 7-23 14-28 7 5 17 10 14 28z|y M24 9m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0M54 9m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0M76 62h6v14h-6zM86 62h5v14h-5z|w M21 52m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M51 52m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0|n M17 66h7v14h-7zM47 66h7v14h-7z",
+  "mihail": "c M16 88V46l34-38 34 38v42z|b M16 46h68v4H16zM16 64h68v4H16z|n M24 88V76c0-7 11-7 11 0v12zM65 88V76c0-7 11-7 11 0v12z|r M44 62V34c0-8 12-8 12 0v28z|y M47 60V44h6v16zM50 38m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0|n M26 52h7v9h-7zM67 52h7v9h-7zM45 72h10v16H45z",
+  "burgersaal": "k M20 88V38h60v50z|r M14 38l36-22 36 22z|c M22 40h6v48h-6zM72 40h6v48h-6zM38 40h5v48h-5zM57 40h5v48h-5z|n M44 88V70c0-8 12-8 12 0v18zM45 46h10v14H45zM30 46h7v12h-7zM63 46h7v12h-7z|y M50 28m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0",
+  "karlstor": "c M8 88V36h20v52zM72 88V36h20v52z|b M22 36h6v52h-6zM86 36h6v52h-6z|c M28 88V48h44v40H62V74c0-15-24-15-24 0v14z|b M28 48h44v5H28z|r M4 36l14-20 14 20zM68 36l14-20 14 20z|n M14 46h6v12h-6zM78 46h6v12h-6zM14 68h6v10h-6zM78 68h6v10h-6z",
+  "sud": "g M28 54c0-34 44-34 44 0z|n M45 28V16h10v12z|c M6 88V54h88v34z|b M6 54h88v5H6z|c M34 56l16-14 16 14z|r M14 66h7v14h-7zM27 66h7v14h-7zM66 66h7v14h-7zM79 66h7v14h-7z|n M42 88V72c0-10 16-10 16 0v16z",
+  "lenbach": "y M8 88V48h52v40z|r M3 48l13-14h36l13 14z|Y M62 88V38h30v50z|n M16 56h8v12h-8zM30 56h8v12h-8zM44 56h8v12h-8zM28 88V74h12v14zM68 48h18v6H68zM68 62h18v6H68z",
+  "propilei": "c M4 88V26h22v62zM74 88V26h22v62z|b M4 26h22v5H4zM74 26h22v5H74z|c M24 52l26-16 26 16v5H24z|c M29 57h6v31h-6zM41 57h6v31h-6zM53 57h6v31h-6zM65 57h6v31h-6z|n M11 40h8v14h-8zM81 40h8v14h-8zM11 64h8v14h-8zM81 64h8v14h-8z",
+  "glyptothek": "c M10 40l40-24 40 24v6H10z|b M10 42h80v4H10z|c M15 46h8v36h-8zM30 46h8v36h-8zM46 46h8v36h-8zM62 46h8v36h-8zM77 46h8v36h-8z|b M8 82h84v7H8z|r M50 32m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0",
+  "obelisk": "n M40 74l6-60 4-8 4 8 6 60z|Y M50 6l4 8 6 60h-7z|c M32 74h36v10H32z|b M24 84h52v6H24z",
+  "theatiner": "y M36 88V48h28v40z|y M34 48l16-12 16 12z|y M12 88V36h22v52zM66 88V36h22v52z|Y M28 36h6v52h-6zM82 36h6v52h-6z|n M10 36c0-13 7-17 13-24 6 7 13 11 13 24zM64 36c0-13 7-17 13-24 6 7 13 11 13 24zM44 88V74c0-8 12-8 12 0v14z|w M40 54h4v13h-4zM56 54h4v13h-4z|n M18 48h7v13h-7zM72 48h7v13h-7zM18 70h7v12h-7zM72 70h7v12h-7z",
+  "feldherrnhalle": "c M6 82V30h88v52H84V56c0-13-16-13-16 0v26h-10V56c0-13-16-13-16 0v26H32V56c0-13-16-13-16 0v26z|b M4 25h92v6H4zM2 82h96v7H2z|n M46 82V64c0-5 8-5 8 0v18zM20 82V66c0-5 8-5 8 0v16zM72 82V66c0-5 8-5 8 0v16z",
+  "rezidenciya": "Y M50 48m-38 0a38 38 0 1 0 76 0a38 38 0 1 0-76 0|y M24 26m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M76 26m-9 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0M50 50m-26 0a26 26 0 1 0 52 0a26 26 0 1 0-52 0|n M40 44m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M60 44m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M48 60h4v8h-4z|r M41 53h18l-9 10z",
+  "opera": "r M20 34l30-20 30 20z|c M24 34h52v12H24z|c M10 60l40-16 40 16v5H10z|c M16 65h7v18h-7zM30 65h7v18h-7zM46 65h8v18h-8zM63 65h7v18h-7zM77 65h7v18h-7z|b M8 83h84v6H8z|n M39 65h5v18h-5zM56 65h5v18h-5z"
+ }
+}
